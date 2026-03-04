@@ -29,7 +29,7 @@ const renderGifts = async () => {
 
       readMore = document.createElement("a");
       readMore.textContent = "Read More >";
-      readMore.href = "http://localhost:5175/gifts/" + gift.id;
+      readMore.href = window.location.origin +"/gifts/" + gift.id;
 
       bottomContainer.appendChild(readMore);
 
