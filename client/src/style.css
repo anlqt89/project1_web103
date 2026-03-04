@@ -33,9 +33,10 @@ header {
 }
 
 .header-left img {
-  height: 42px;
-  width: 42px;
-  object-fit: contain;
+  height: 60px;
+  width: 60px;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
 .header-left h1 {
@@ -52,7 +53,7 @@ header {
 }
 
 .header-right button {
-  background-color: #1d1d1f;
+  background-color: #6f4e37;
   color: #fff;
   border: none;
   border-radius: 20px;
@@ -98,11 +99,14 @@ main {
 }
 
 .top-container {
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center center;
   height: 200px;
-  background-color: #e5e5ea;
+  overflow: hidden;
+}
+
+.top-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .bottom-container {
@@ -114,8 +118,9 @@ main {
 }
 
 .bottom-container h3 {
-  margin-top: 10px;
-  margin-bottom: 6px;
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 500;
 }
 
 .bottom-container p {
@@ -126,7 +131,7 @@ main {
 }
 
 .bottom-container a {
-  color: #6e6af0;
+  color: #4a2c1a;
   text-decoration: none;
   font-size: 0.88rem;
   font-weight: 500;
