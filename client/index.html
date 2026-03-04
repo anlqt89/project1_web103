@@ -4,6 +4,23 @@
     <title>UnEarthed</title>
     <link rel="icon" type="image/x-icon" href="/assets/logo.jpg">
     <link rel="stylesheet" href="/src/style.css">
+    <script>
+      (async () => {
+        const path = window.location.pathname;
+        if (path === "/" || path === "") return;
+
+        const giftMatch = path.match(/^\/gifts\/(\d+)$/);
+        if (giftMatch) {
+          const id = parseInt(giftMatch[1]);
+          const response = await fetch("/gifts");
+          const data = await response.json();
+          const valid = data.find((g) => g.id === id);
+          if (valid) return;
+        }
+
+        window.location.replace("/404.html");
+      })();
+    </script>
     <script defer src="/scripts/header.js"></script>
     <script defer src="/scripts/gifts.js"></script>
   </head>

@@ -1,5 +1,5 @@
 const renderGifts = async () => {
-  const response = await fetch("http://localhost:3001/gifts");
+  const response = await fetch("/gifts");
   const data = await response.json();
   const mainContent = document.getElementById("main-content");
   if (data) {
@@ -29,7 +29,7 @@ const renderGifts = async () => {
 
       readMore = document.createElement("a");
       readMore.textContent = "Read More >";
-      readMore.href = "http://localhost:3001/gifts/" + gift.id;
+      readMore.href = "http://localhost:5175/gifts/" + gift.id;
 
       bottomContainer.appendChild(readMore);
 
@@ -46,7 +46,7 @@ renderGifts();
 const renderGift = async () => {
   const requestedID = parseInt(window.location.href.split("/").pop());
   const giftContent = document.getElementById("gift-content");
-  const response = await fetch("http://localhost:3001/gifts");
+  const response = await fetch("/gifts");
   const data = await response.json();
   let gift;
   gift = data.find((gift) => gift.id === requestedID);
@@ -60,7 +60,7 @@ const renderGift = async () => {
     document.getElementById("description").textContent = gift.description;
     document.title = gift.name;
   } else {
-    window.location.href = "http://localhost:3001/404";
+    window.location.href = "/404.html";
   }
 };
 

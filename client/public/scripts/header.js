@@ -18,7 +18,7 @@ headerRight.className = "header-right";
 headerButton = document.createElement("button");
 headerButton.textContent = "Home";
 headerButton.addEventListener("click", function handleClick(event) {
-  window.location = "http://localhost:5175/";
+  window.location = "/";
 });
 
 headerLeft.appendChild(img);
