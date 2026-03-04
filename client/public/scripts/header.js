@@ -1,0 +1,30 @@
+const header = document.querySelector("header");
+
+const headerContainer = document.createElement("div");
+headerContainer.className = "header-container";
+
+headerLeft = document.createElement("div");
+headerLeft.className = "header-left";
+
+img = document.createElement("img");
+img.src = "/assets/logo.png";
+
+title = document.createElement("h1");
+title.textContent = "UnEarthed";
+
+headerRight = document.createElement("div");
+
+headerButton = document.createElement("button");
+headerButton.textContent = "Home";
+headerButton.addEventListener("click", function handleClick(event) {
+  window.location = "/";
+});
+
+headerLeft.appendChild(img);
+headerLeft.appendChild(title);
+
+headerRight.appendChild(headerButton);
+
+headerContainer.appendChild(headerLeft);
+headerContainer.appendChild(headerRight);
+header.appendChild(headerContainer);
