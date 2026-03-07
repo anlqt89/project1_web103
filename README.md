@@ -1,4 +1,4 @@
-# WEB103 Project 2 - *Name of App Here*
+# WEB103 Project 2 - *Chon Coffee Shop*
 
 Submitted by: An Lam
 
