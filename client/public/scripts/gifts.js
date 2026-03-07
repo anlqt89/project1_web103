@@ -4,6 +4,7 @@ const renderGifts = async () => {
   const mainContent = document.getElementById("main-content");
   if (data) {
     data.map((gift) => {
+        console.log(gift)
       card = document.createElement("div");
       card.className = "card";
       topContainer = document.createElement("div");
@@ -19,7 +20,8 @@ const renderGifts = async () => {
       bottomContainer.className = "bottom-container";
 
       giftPrice = document.createElement("p");
-      giftPrice.textContent = "$" + gift.pricePoint;
+  
+      giftPrice.textContent = "$" + gift.pricepoint;
 
       giftName = document.createElement("h3");
       giftName.textContent = gift.name;
